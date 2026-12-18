@@ -1,0 +1,14 @@
+{
+  "name": "D4NTES Ticket AutoClaim",
+  "description": "Auto jump, claim and message for new tickets",
+  "authors": [
+    {
+      "name": "D4NTES"
+    }
+  ],
+  "main": "index.js",
+  "hash": "fd2d942601e964f838e975ddc865d6cafbab58bc497a61ae66f81d6fd68360ee",
+  "vendetta": {
+    "icon": "ic_message_edit"
+  }
+}
